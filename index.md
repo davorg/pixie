@@ -29,7 +29,7 @@ posts, so I can remember where and when they were posted.
 | Year | Date | Site | Title | Subject |
 |------| ---- | ---- | ----- | ------- |
 {% for post in posts -%}
-| {{ post.date | date: "%Y" }} | {{ post.date | date: "%-d %b" }} | {{ post.site }} | [{{ post.title }}]({{ post.url }}) | {% if post.subject.url %}[{{ post.subject.name }}]({{ post.subject.url }}){% else %}{{post.subject.name}}{% endif %] |
+| {{ post.date | date: "%Y" }} | {{ post.date | date: "%-d %b" }} | {{ post.site }} | [{{ post.title }}]({{ post.url }}) | {% if post.subject.url %}[{{ post.subject.name }}]({{ post.subject.url }}){% else %}{{post.subject.name}}{% endif %} |
 {% endfor %}
 
 ---
