@@ -38,6 +38,15 @@
       "name": "App::BlurFill",
       "url": "https://metacpan.org/dist/App-BlurFill"
     }
+  },
+  {
+     "date": "2026-12-04",
+     "site": "Perl Advent Calendar",
+     "title": "Pixie's Little Helpers",
+     "url": "https://perladvent.org/2026/2026-12-04.html",
+     "subject": {
+       "name": "AI-assisted coding"
+     }
   }
 ]
 
