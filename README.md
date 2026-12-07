@@ -10,6 +10,7 @@ The articles live on other sites; this repository maintains their catalogue.
 | --- | --- |
 | [`_data/posts.json`](_data/posts.json) | Article records; the source of truth for the table. |
 | [`index.md`](index.md) | Homepage copy, metadata, hero image, Liquid table template, and author/contact links. |
+| [`christmas.md`](christmas.md) | Reader's guide to the Christmas folklore behind the stories; published at `/christmas/`. |
 | [`_config.yml`](_config.yml) | Site metadata, canonical URL, theme, analytics ID, plugins, and build exclusions. |
 | [`assets/css/style.scss`](assets/css/style.scss) | Imports Primer's styles, then adds the home link and hero image rules. |
 | [`_includes/head-custom-google-analytics.html`](_includes/head-custom-google-analytics.html) | Overrides Primer's analytics include with GA4 code. |

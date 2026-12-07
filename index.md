@@ -25,6 +25,9 @@ parents had strange ideas about names).
 I thought it would be a good idea to start to collect a list of these
 posts, so I can remember where and when they were posted.
 
+Wondering who Santa is, why elves work at the North Pole, or what's odd about
+Pixie's name? Read [the Christmas background to these stories]({{ '/christmas/' | relative_url }}).
+
 {% assign posts = site.data.posts | sort: 'date' %}
 | Year | Date | Site | Title | Subject |
 |------| ---- | ---- | ----- | ------- |
