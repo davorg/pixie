@@ -11,6 +11,11 @@ permalink: /christmas/
   <a href="{{ '/' | relative_url }}">Pixie's articles</a>
 </p>
 
+<img
+  src="{{ '/pixie-the-elf.png' | relative_url }}"
+  alt="Pixie the Elf, a young red-haired elf working on a laptop in Santa's office at the North Pole"
+  class="pixie-hero">
+
 # Santa, elves and the North Pole
 
 My stories about Pixie assume some familiarity with a particular collection
