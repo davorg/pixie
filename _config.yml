@@ -17,3 +17,9 @@ google_analytics: G-MSYT63QGK5
 plugins:
   - jekyll-seo-tag
 
+# Keep maintainer documentation out of the public site.
+exclude:
+  - README.md
+  - AGENTS.md
+  - CNAME # Preserve the GitHub Pages build's default exclusion.
+
